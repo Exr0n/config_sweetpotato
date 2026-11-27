@@ -316,6 +316,27 @@
                                 ]
                             }
                         ]
+                    },
+                    {
+                        "description": "Command-O opens Tophat",
+                        "manipulators": [
+                            {
+                                "type": "basic",
+                                "from": {
+                                    "key_code": "o",
+                                    "modifiers": {
+                                        "mandatory": [
+                                            "command"
+                                        ]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "shell_command": "/usr/bin/open -b io.pinkmatter.tophat-desktop"
+                                    }
+                                ]
+                            }
+                        ]
                     }
                 ]
             },
